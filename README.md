@@ -13,10 +13,16 @@ Project repo: https://github.com/
 
 ```bash
 conda create -n mchatbot python=3.8 -y
+
+#@ramanwaliagithub ➜ /workspaces/medical-chatbot (main) $ conda config --add channels defaults
+#ramanwaliagithub ➜ /workspaces/medical-chatbot (main) $ conda config --set channel_priority strict
+#@ramanwaliagithub ➜ /workspaces/medical-chatbot (main) $ conda create -n mchatbot python=3.12.1 -y
+
 ```
 
 ```bash
 conda activate mchatbot
+#@ramanwaliagithub ➜ /workspaces/medical-chatbot (main) $ conda activate /opt/conda/envs/mchatbot
 ```
 
 ### STEP 02- install the requirements
